@@ -1,0 +1,9 @@
+n=6 period=1 tested=32 no-local-negative=8 all surviving have fixed points
+n=6 period=2 tested=7776 no-local-negative=639 all surviving have fixed points
+n=7 period=1 tested=64 no-local-negative=1 all surviving have fixed points
+n=8 period=1 tested=128 no-local-negative=20 all surviving have fixed points
+n=8 period=2 tested=279936 no-local-negative=95411 all surviving have fixed points
+n=9 period=1 tested=256 no-local-negative=1 all surviving have fixed points
+n=10 period=1 tested=512 no-local-negative=32 all surviving have fixed points
+n=10 period=2 tested=10077696 no-local-negative=299949 all surviving have fixed points
+n=11 period=1 tested=1024 no-local-negative=1 all surviving have fixed points
